@@ -2,8 +2,6 @@
 import 'package:flutter/material.dart';
 
 
-class PantallaEstevenViracocha extends StatelessWidget {
-
 class PantallaLeonardo extends StatelessWidget {
 
   const PantallaLeonardo({super.key});
