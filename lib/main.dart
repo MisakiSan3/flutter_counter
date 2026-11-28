@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_counter/Presentacion/Screens/pantalla.dart';
+import 'package:flutter_counter/Presentacion/Screens/funciones_gomez.dart';
 //import 'package:flutter_counter/Presentacion/Screens/pantallanarvaez.dart';
 
 
@@ -12,6 +13,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(debugShowCheckedModeBanner: false, home: Pantalla());
+    return MaterialApp(debugShowCheckedModeBanner: false, theme: ThemeData(useMaterial3: true, colorSchemeSeed: Colors.amberAccent), home: Gomez());
   }
 }
+
